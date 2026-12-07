@@ -2505,7 +2505,7 @@ class MainActivity : AppCompatActivity() {
                 val themedPkgs = HashSet<String>()
                 try {
                     val xml = assets.open("appfilter.xml").bufferedReader().use { it.readText() }
-                    val rx = Regex("""ComponentInfo\{([^/]+)/""")
+                                        val rx = Regex("ComponentInfo\\{([^/]+)/")
                     rx.findAll(xml).forEach { m -> themedPkgs.add(m.groupValues[1]) }
                 } catch (_: Exception) {
                 }
