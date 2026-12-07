@@ -46,8 +46,9 @@ def gen_crimson_liquid(seed: int) -> Image.Image:
     warped = n3[wy, wx]
 
     # Smooth warped field for silky liquid folds
-    w_img = Image.fromarray(warped, mode="F").filter(ImageFilter.GaussianBlur(radius=2.2))
-    field = np.asarray(w_img, dtype=np.float32)
+    w_u8 = np.clip(warped * 255.0, 0, 255).astype(np.uint8)
+    w_img = Image.fromarray(w_u8, mode="L").filter(ImageFilter.GaussianBlur(radius=2.2))
+    field = np.asarray(w_img, dtype=np.float32) / 255.0
 
     gy, gx = np.gradient(field)
     ridge = np.hypot(gx, gy)
