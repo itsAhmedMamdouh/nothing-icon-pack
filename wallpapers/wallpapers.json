@@ -1,0 +1,404 @@
+{
+  "wallpapers": [
+    {
+      "id": "wall_01",
+      "name": "Crimson Liquid 01",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_01.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_01.jpg"
+    },
+    {
+      "id": "wall_02",
+      "name": "Crimson Liquid 02",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_02.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_02.jpg"
+    },
+    {
+      "id": "wall_03",
+      "name": "Crimson Liquid 03",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_03.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_03.jpg"
+    },
+    {
+      "id": "wall_04",
+      "name": "Crimson Liquid 04",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_04.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_04.jpg"
+    },
+    {
+      "id": "wall_05",
+      "name": "Crimson Liquid 05",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_05.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_05.jpg"
+    },
+    {
+      "id": "wall_06",
+      "name": "Crimson Liquid 06",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_06.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_06.jpg"
+    },
+    {
+      "id": "wall_07",
+      "name": "Crimson Liquid 07",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_07.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_07.jpg"
+    },
+    {
+      "id": "wall_08",
+      "name": "Crimson Liquid 08",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_08.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_08.jpg"
+    },
+    {
+      "id": "wall_09",
+      "name": "Crimson Liquid 09",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_09.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_09.jpg"
+    },
+    {
+      "id": "wall_10",
+      "name": "Crimson Liquid 10",
+      "author": "Nothing Pack",
+      "category": "Crimson Liquid",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_10.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_10.jpg"
+    },
+    {
+      "id": "wall_11",
+      "name": "Dot Matrix 01",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_11.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_11.jpg"
+    },
+    {
+      "id": "wall_12",
+      "name": "Dot Matrix 02",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_12.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_12.jpg"
+    },
+    {
+      "id": "wall_13",
+      "name": "Dot Matrix 03",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_13.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_13.jpg"
+    },
+    {
+      "id": "wall_14",
+      "name": "Dot Matrix 04",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_14.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_14.jpg"
+    },
+    {
+      "id": "wall_15",
+      "name": "Dot Matrix 05",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_15.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_15.jpg"
+    },
+    {
+      "id": "wall_16",
+      "name": "Dot Matrix 06",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_16.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_16.jpg"
+    },
+    {
+      "id": "wall_17",
+      "name": "Dot Matrix 07",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_17.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_17.jpg"
+    },
+    {
+      "id": "wall_18",
+      "name": "Dot Matrix 08",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_18.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_18.jpg"
+    },
+    {
+      "id": "wall_19",
+      "name": "Dot Matrix 09",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_19.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_19.jpg"
+    },
+    {
+      "id": "wall_20",
+      "name": "Dot Matrix 10",
+      "author": "Nothing Pack",
+      "category": "Dot Matrix",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_20.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_20.jpg"
+    },
+    {
+      "id": "wall_21",
+      "name": "Red Eclipse 01",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_21.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_21.jpg"
+    },
+    {
+      "id": "wall_22",
+      "name": "Red Eclipse 02",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_22.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_22.jpg"
+    },
+    {
+      "id": "wall_23",
+      "name": "Red Eclipse 03",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_23.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_23.jpg"
+    },
+    {
+      "id": "wall_24",
+      "name": "Red Eclipse 04",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_24.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_24.jpg"
+    },
+    {
+      "id": "wall_25",
+      "name": "Red Eclipse 05",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_25.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_25.jpg"
+    },
+    {
+      "id": "wall_26",
+      "name": "Red Eclipse 06",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_26.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_26.jpg"
+    },
+    {
+      "id": "wall_27",
+      "name": "Red Eclipse 07",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_27.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_27.jpg"
+    },
+    {
+      "id": "wall_28",
+      "name": "Red Eclipse 08",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_28.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_28.jpg"
+    },
+    {
+      "id": "wall_29",
+      "name": "Red Eclipse 09",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_29.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_29.jpg"
+    },
+    {
+      "id": "wall_30",
+      "name": "Red Eclipse 10",
+      "author": "Nothing Pack",
+      "category": "Red Eclipse",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_30.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_30.jpg"
+    },
+    {
+      "id": "wall_31",
+      "name": "Topography 01",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_31.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_31.jpg"
+    },
+    {
+      "id": "wall_32",
+      "name": "Topography 02",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_32.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_32.jpg"
+    },
+    {
+      "id": "wall_33",
+      "name": "Topography 03",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_33.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_33.jpg"
+    },
+    {
+      "id": "wall_34",
+      "name": "Topography 04",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_34.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_34.jpg"
+    },
+    {
+      "id": "wall_35",
+      "name": "Topography 05",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_35.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_35.jpg"
+    },
+    {
+      "id": "wall_36",
+      "name": "Topography 06",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_36.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_36.jpg"
+    },
+    {
+      "id": "wall_37",
+      "name": "Topography 07",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_37.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_37.jpg"
+    },
+    {
+      "id": "wall_38",
+      "name": "Topography 08",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_38.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_38.jpg"
+    },
+    {
+      "id": "wall_39",
+      "name": "Topography 09",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_39.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_39.jpg"
+    },
+    {
+      "id": "wall_40",
+      "name": "Topography 10",
+      "author": "Nothing Pack",
+      "category": "Topography",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_40.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_40.jpg"
+    },
+    {
+      "id": "wall_41",
+      "name": "Minimal Aura 01",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_41.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_41.jpg"
+    },
+    {
+      "id": "wall_42",
+      "name": "Minimal Aura 02",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_42.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_42.jpg"
+    },
+    {
+      "id": "wall_43",
+      "name": "Minimal Aura 03",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_43.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_43.jpg"
+    },
+    {
+      "id": "wall_44",
+      "name": "Minimal Aura 04",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_44.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_44.jpg"
+    },
+    {
+      "id": "wall_45",
+      "name": "Minimal Aura 05",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_45.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_45.jpg"
+    },
+    {
+      "id": "wall_46",
+      "name": "Minimal Aura 06",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_46.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_46.jpg"
+    },
+    {
+      "id": "wall_47",
+      "name": "Minimal Aura 07",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_47.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_47.jpg"
+    },
+    {
+      "id": "wall_48",
+      "name": "Minimal Aura 08",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_48.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_48.jpg"
+    },
+    {
+      "id": "wall_49",
+      "name": "Minimal Aura 09",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_49.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_49.jpg"
+    },
+    {
+      "id": "wall_50",
+      "name": "Minimal Aura 10",
+      "author": "Nothing Pack",
+      "category": "Minimal Aura",
+      "url": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/full/wall_50.jpg",
+      "thumb": "https://raw.githubusercontent.com/itsAhmedMamdouh/nothing-icon-pack/main/wallpapers/thumbs/wall_50.jpg"
+    }
+  ]
+}
