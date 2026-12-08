@@ -29,10 +29,15 @@ jobs:
           python -m pip install --upgrade pip
           pip install pillow numpy svgelements
 
-      - name: Generate 50 AMOLED Wallpapers
+      - name: Generate 50 AMOLED Wallpapers (if missing)
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 scripts/generate_wallpapers.py
+        run: |
+          if [ ! -f wallpapers/wallpapers.json ]; then
+            python3 scripts/generate_wallpapers.py
+          else
+            echo "50 Wallpapers already exist, skipping regeneration."
+          fi
 
       - name: Publish Wallpapers to Repo
         run: |
@@ -44,12 +49,16 @@ jobs:
             git push origin HEAD:main
           fi
 
-      - name: Clone Lawnicons Source SVGs
-        run: git clone --depth 1 https://github.com/LawnchairLauncher/lawnicons.git lawnicons
+      - name: Clone Lawnicons & Arcticons Sources
+        run: |
+          git clone --depth 1 https://github.com/LawnchairLauncher/lawnicons.git lawnicons
+          git clone --depth 1 https://github.com/Arcticons-Team/Arcticons.git arcticons
 
-      - name: Build Adaptive Nothing Icons
+      - name: Build 10,000 Adaptive Nothing Icons
         env:
           LAWNICONS_DIR: lawnicons
+          ARCTICONS_DIR: arcticons
+          MAX_ICONS: "10000"
         run: python3 scripts/build_icons.py
 
       - name: Generate Android App Project
@@ -113,5 +122,5 @@ jobs:
           else
             gh release create v1.0.0 Nothing-v1.0.0.apk \
               --title "Nothing Adaptive Icon Pack v1.0.0" \
-              --notes "Nothing Adaptive Icon Pack (Dark & Light) + 50 AMOLED Wallpapers for Smart Launcher 6 & all major launchers."
+              --notes "10,000 Adaptive Dual-Tone Icons (Dark & Light) + 50 AMOLED Wallpapers for Smart Launcher 6 & all major launchers."
           fi
